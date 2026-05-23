@@ -1,0 +1,4 @@
+interface:
+  display_name: "Copywriting"
+  short_description: "Write client-ready marketing copy"
+  default_prompt: "Use $copywriting to write measured marketing copy for a finance or commercial real estate page."

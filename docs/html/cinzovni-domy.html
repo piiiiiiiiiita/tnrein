@@ -1,0 +1,570 @@
+<!doctype html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;600;700&amp;display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              outline: "#90909a",
+              "tertiary-fixed-dim": "#bac3ff",
+              "on-secondary-fixed-variant": "#574500",
+              "on-secondary-container": "#342800",
+              "on-tertiary": "#212b64",
+              "primary-container": "#111a4a",
+              "on-tertiary-container": "#7882c1",
+              "tertiary-fixed": "#dee0ff",
+              "surface-container": "#191e38",
+              "on-primary-fixed": "#0d1647",
+              "inverse-primary": "#535b8e",
+              "surface-container-lowest": "#070c26",
+              "surface-dim": "#0c112b",
+              "surface-tint": "#bbc3fd",
+              primary: "#bbc3fd",
+              "on-tertiary-fixed": "#08144f",
+              "tertiary-container": "#0c1852",
+              "outline-variant": "#46464f",
+              "on-background": "#dee0ff",
+              "on-primary": "#242c5d",
+              tertiary: "#bac3ff",
+              "on-primary-fixed-variant": "#3b4375",
+              "on-secondary-fixed": "#241a00",
+              "inverse-on-surface": "#2a2f4a",
+              "surface-bright": "#333753",
+              background: "#0c112b",
+              "secondary-fixed": "#ffe088",
+              "on-error": "#690005",
+              "secondary-fixed-dim": "#e9c349",
+              "primary-fixed": "#dee0ff",
+              "on-surface-variant": "#c6c5d0",
+              secondary: "#e9c349",
+              "surface-variant": "#2e334f",
+              "on-surface": "#dee0ff",
+              "on-error-container": "#ffdad6",
+              "error-container": "#93000a",
+              "surface-container-highest": "#2e334f",
+              "on-primary-container": "#7b83b9",
+              "on-secondary": "#3c2f00",
+              "inverse-surface": "#dee0ff",
+              "surface-container-high": "#232843",
+              error: "#ffb4ab",
+              "secondary-container": "#af8d11",
+              surface: "#0c112b",
+              "primary-fixed-dim": "#bbc3fd",
+              "surface-container-low": "#151a34",
+              "on-tertiary-fixed-variant": "#38427c",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              unit: "8px",
+              "section-padding-lg": "120px",
+              "margin-mobile": "16px",
+              gutter: "24px",
+              "container-max": "1280px",
+            },
+            fontFamily: {
+              "label-sm": ["Manrope"],
+              "body-md": ["Manrope"],
+              "display-lg": ["Playfair Display"],
+              "headline-md": ["Playfair Display"],
+              "headline-lg-mobile": ["Playfair Display"],
+              "headline-lg": ["Playfair Display"],
+              "body-lg": ["Manrope"],
+            },
+            fontSize: {
+              "label-sm": [
+                "12px",
+                { lineHeight: "1", letterSpacing: "0.1em", fontWeight: "600" },
+              ],
+              "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+              "display-lg": [
+                "64px",
+                {
+                  lineHeight: "1.1",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-md": ["32px", { lineHeight: "1.3", fontWeight: "500" }],
+              "headline-lg-mobile": [
+                "32px",
+                { lineHeight: "1.2", fontWeight: "600" },
+              ],
+              "headline-lg": ["48px", { lineHeight: "1.2", fontWeight: "600" }],
+              "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .glass-card {
+        background: rgba(17, 26, 74, 0.4);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(233, 195, 73, 0.15);
+      }
+      body {
+        background-color: #111415;
+        color: #dee0ff;
+      }
+      .gradient-overlay {
+        background: linear-gradient(
+          to bottom,
+          rgba(17, 26, 74, 0.2),
+          rgba(17, 26, 74, 0.6),
+          #111415
+        );
+      }
+    </style>
+  </head>
+  <body
+    class="font-body-md text-on-surface selection:bg-secondary selection:text-on-secondary-container bg-[#111415]">
+    <!-- TopNavBar -->
+    <nav
+      class="fixed top-0 w-full z-50 bg-[#111415]/80 backdrop-blur-xl border-b border-white/5">
+      <div
+        class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+        <span
+          class="font-display text-headline-md tracking-tighter text-on-surface"
+          >TNREIN</span
+        >
+        <div class="hidden md:flex items-center gap-8">
+          <a
+            class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-500"
+            href="#"
+            >Úvod</a
+          >
+          <a
+            class="font-label text-label-sm uppercase tracking-widest text-secondary border-b border-secondary pb-1"
+            href="#"
+            >Komerční pronájmy</a
+          >
+          <a
+            class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-500"
+            href="#"
+            >Činžovní domy</a
+          >
+          <a
+            class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-500"
+            href="#"
+            >Investice</a
+          >
+          <a
+            class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-500"
+            href="#"
+            >O mně</a
+          >
+          <a
+            class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-500"
+            href="#"
+            >Reference</a
+          >
+          <a
+            class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-500"
+            href="#"
+            >Kontakt</a
+          >
+        </div>
+        <button
+          class="bg-secondary text-on-secondary px-6 py-2 font-label text-label-sm uppercase tracking-widest hover:bg-white hover:text-primary-container transition-all duration-300">
+          Soukromý přístup
+        </button>
+      </div>
+    </nav>
+    <main class="pt-20">
+      <!-- Hero Section -->
+      <section
+        class="relative min-h-[870px] flex items-center justify-center overflow-hidden bg-[#111415]">
+        <div class="absolute inset-0 z-0">
+          <img
+            class="w-full h-full object-cover opacity-30"
+            data-alt="A low-angle cinematic shot of a grand Neo-Renaissance apartment building in Prague at dusk. The warm golden light from the ornate windows contrasts beautifully with the deep midnight blue sky."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1esTK_vHRIzzSIoA9NqwmWjT6-kYujEHMia-lMf_PG-Y-2xDeape-eoXBIz4V2Jh56OU0OzRUY05M7UUhxYPDopffWgAEqOwO1I6tl-8s3lN86OBWyGb93dBCAB7KNTA4S09zrQMGc5Lc9y7JKYyn8wg2S6p6rYB9v7mepct5n2l9srrdyCgtS6YvCg7FoIrpqny92d6EbLiKEH66qqmMonfKPNbPJsW_5_3uLnV5B-y5GpLc4VO57SK6ufrhlSqm2YjdxqeJ2No" />
+          <div class="absolute inset-0 gradient-overlay"></div>
+        </div>
+        <div
+          class="relative z-10 max-w-4xl text-center px-8 md:px-16 lg:px-section-padding-lg">
+          <span
+            class="font-label-sm text-label-sm uppercase tracking-[0.3em] text-secondary mb-6 block"
+            >Excelence v aktivách</span
+          >
+          <h1
+            class="font-display-lg text-display-lg-mobile md:text-display-lg mb-8 text-on-surface">
+            Pražské činžovní domy
+          </h1>
+          <p
+            class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-12">
+            Specializované zprostředkování pro rezidenční portfolia s vysokým
+            výnosem a historické objekty. Diskrétnost je naším základním
+            principem při každé transakci.
+          </p>
+          <div class="flex flex-col md:flex-row gap-6 justify-center">
+            <a
+              class="px-10 py-4 bg-secondary text-on-secondary font-label-sm text-label-sm uppercase tracking-widest hover:brightness-110 transition-all duration-300"
+              href="#sellers"
+              >Pro majitele</a
+            >
+            <a
+              class="px-10 py-4 border border-secondary text-secondary font-label-sm text-label-sm uppercase tracking-widest hover:bg-secondary/10 transition-all duration-300"
+              href="#investors"
+              >Pro investory</a
+            >
+          </div>
+        </div>
+      </section>
+      <!-- Divided Philosophy Section -->
+      <section class="py-32 bg-primary-container border-y border-secondary/5">
+        <div
+          class="max-w-container-max mx-auto px-8 md:px-16 lg:px-section-padding-lg">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+            <div>
+              <h2 class="font-headline-lg text-headline-lg mb-8" id="sellers">
+                Strategický prodej pro majitele
+              </h2>
+              <p
+                class="font-body-lg text-body-lg text-on-surface-variant mb-10 leading-relaxed">
+                Prodej vícebytového aktiva vyžaduje víc než jen inzerci;
+                vyžaduje privátní strategii. Chráníme reputaci vašeho majetku
+                tím, že se vyhýbáme veřejným platformám a místo toho oslovujeme
+                kurátorský okruh kvalifikovaných institucionálních a soukromých
+                rodinných kanceláří.
+              </p>
+              <ul class="space-y-6">
+                <li class="flex items-start gap-4">
+                  <span
+                    class="material-symbols-outlined text-secondary"
+                    style="font-variation-settings: &quot;FILL&quot; 1"
+                    >verified</span
+                  >
+                  <div>Objem transakcí</div>
+                </li>
+                <li class="flex items-start gap-4">
+                  <span
+                    class="material-symbols-outlined text-secondary"
+                    style="font-variation-settings: &quot;FILL&quot; 1"
+                    >shutter_speed</span
+                  >
+                  <div>Objem transakcí</div>
+                </li>
+              </ul>
+            </div>
+            <div class="relative group">Objem transakcí</div>
+          </div>
+        </div>
+      </section>
+      <!-- Investor Section (Bento Grid) -->
+      <section class="py-32 bg-[#111415]" id="investors">
+        <div
+          class="max-w-container-max mx-auto px-8 md:px-16 lg:px-section-padding-lg">
+          <div class="text-center mb-20">
+            <span
+              class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-secondary mb-4 block"
+              >Akviziční služby</span
+            >
+            <h2 class="font-headline-lg text-headline-lg">
+              Budování trvalého výnosu v Praze
+            </h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div
+              class="md:col-span-2 glass-card p-12 flex flex-col justify-between group rounded-sm">
+              <div>
+                <div
+                  class="w-12 h-12 bg-secondary/20 flex items-center justify-center mb-8 border border-secondary/30">
+                  <span class="material-symbols-outlined text-secondary"
+                    >visibility_off</span
+                  >
+                </div>
+                <h3 class="font-headline-md text-headline-md mb-6">
+                  Exkluzivní off-market přístup
+                </h3>
+                <p class="text-on-surface-variant font-body-lg max-w-xl">
+                  Nejcennější aktiva v Praze 1, 2 a 7 se nikdy nedostanou na
+                  volný trh. Naše síť poskytuje přednostní příležitosti k
+                  investicím do památkových rekonstrukcí a stabilizovaných
+                  nájemních portfolií.
+                </p>
+              </div>
+              <div
+                class="mt-12 flex items-center gap-2 text-secondary font-label-sm uppercase tracking-widest cursor-pointer group-hover:translate-x-2 transition-transform duration-300">
+                Požádat o přístup k portfoliu
+                <span class="material-symbols-outlined text-sm"
+                  >arrow_forward</span
+                >
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div
+              class="bg-primary-container p-12 border border-secondary/10 rounded-sm">
+              <span class="text-secondary font-label-sm block mb-4"
+                >Akviziční služby</span
+              >
+              <h4 class="font-headline-md text-2xl mb-4 text-on-surface">
+                Hloubková prověrka
+              </h4>
+              <p class="text-on-surface-variant">
+                Kompletní technické, právní a ekonomické posouzení každé stavby
+                před prezentací.
+              </p>
+            </div>
+            <!-- Card 3 -->
+            <div
+              class="bg-primary-container p-12 border border-secondary/10 rounded-sm">
+              <span class="text-secondary font-label-sm block mb-4"
+                >Akviziční služby</span
+              >
+              <h4 class="font-headline-md text-2xl mb-4 text-on-surface">
+                Optimalizace výnosů
+              </h4>
+              <p class="text-on-surface-variant">
+                Strategické poradenství v oblasti rekonstrukce, rozdělování
+                jednotek a dlouhodobé správy pronájmů.
+              </p>
+            </div>
+            <!-- Card 4 -->
+            <div
+              class="md:col-span-2 relative h-80 overflow-hidden group rounded-sm border border-secondary/10">
+              <img
+                class="w-full h-full object-cover absolute inset-0 opacity-40 group-hover:scale-110 transition-transform duration-1000"
+                data-alt="A macro shot of architectural glass and steel from a modern building reflecting a historic Prague facade."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZzKStKkCiMgjzYcCeRMUi9ZwMTDeoQjDoOWbmrPxWBXgdrsguOWQ4FBvngwA8FLDjN8PRh8GVXSezxjZN89WGnDfRBZprVeFIsMJSwlNPuuFXxYTs6Jg0z65Ekcqw8xnbQ5yM0igiDRPFBMlPmeZfmpuiKEeP7kgltAVB9b6zpT5aOpQI7iO2qDr95JKjEXDJ6WupdtcuLmVwnC_4ntHJDscq6k5XUaCiF7AT0pZmaK7eLu0NTDDyYh8Unx5fr3O8f0-Xzqczz5k" />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-[#111415] to-transparent"></div>
+              <div class="absolute bottom-8 left-8">
+                <span
+                  class="font-label-sm text-secondary uppercase tracking-widest"
+                  >Historické objekty</span
+                >
+                <p class="text-headline-md text-on-surface mt-2">
+                  Zachování hodnoty napříč generacemi
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Stats Bar -->
+      <section class="py-20 bg-primary-container border-y border-secondary/10">
+        <div
+          class="max-w-container-max mx-auto px-8 md:px-16 lg:px-section-padding-lg grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+          <div>
+            <div class="font-display-lg text-4xl text-secondary mb-2">
+              €450M+
+            </div>
+            <div
+              class="font-label-sm uppercase tracking-widest text-on-surface-variant">
+              Objem transakcí
+            </div>
+          </div>
+          <div>
+            <div class="font-display-lg text-4xl text-secondary mb-2">85%</div>
+            <div
+              class="font-label-sm uppercase tracking-widest text-on-surface-variant">
+              Podíl off-market
+            </div>
+          </div>
+          <div>
+            <div class="font-display-lg text-4xl text-secondary mb-2">120+</div>
+            <div
+              class="font-label-sm uppercase tracking-widest text-on-surface-variant">
+              Budov ve správě
+            </div>
+          </div>
+          <div>
+            <div class="font-display-lg text-4xl text-secondary mb-2">15yr</div>
+            <div
+              class="font-label-sm uppercase tracking-widest text-on-surface-variant">
+              Průměrné partnerství
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Contact Form Section -->
+      <section
+        class="py-32 max-w-4xl mx-auto px-8 md:px-16 lg:px-section-padding-lg"
+        id="contact">
+        <div class="text-center mb-16">
+          <h2 class="font-headline-lg text-headline-lg mb-4">
+            Žádost o důvěrnou konzultaci
+          </h2>
+          <p class="text-on-surface-variant font-body-lg">
+            Pro diskrétní dotazy ohledně akvizice nebo prodeje konkrétních
+            aktiv.
+          </p>
+        </div>
+        <form class="space-y-12">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+            <div class="relative">
+              <label
+                class="font-label-sm text-label-sm uppercase text-secondary mb-2 block"
+                >Celé jméno</label
+              >
+              <input
+                class="w-full bg-transparent border-0 border-b border-secondary/30 py-3 focus:ring-0 focus:border-secondary transition-colors text-on-surface placeholder:text-outline/30"
+                placeholder="Jan Novák"
+                type="text" />
+            </div>
+            <div class="relative">
+              <label
+                class="font-label-sm text-label-sm uppercase text-secondary mb-2 block"
+                >Celé jméno</label
+              >
+              <input
+                class="w-full bg-transparent border-0 border-b border-secondary/30 py-3 focus:ring-0 focus:border-secondary transition-colors text-on-surface placeholder:text-outline/30"
+                placeholder="novak@spolecnost.cz"
+                type="email" />
+            </div>
+            <div class="relative">
+              <label
+                class="font-label-sm text-label-sm uppercase text-secondary mb-2 block"
+                >Celé jméno</label
+              >
+              <input
+                class="w-full bg-transparent border-0 border-b border-secondary/30 py-3 focus:ring-0 focus:border-secondary transition-colors text-on-surface placeholder:text-outline/30"
+                placeholder="Jan Novák"
+                type="text" />
+            </div>
+            <div class="relative">
+              <label
+                class="font-label-sm text-label-sm uppercase text-secondary mb-2 block"
+                >Typ dotazu</label
+              >
+              <select
+                class="w-full bg-transparent border-0 border-b border-secondary/30 py-3 focus:ring-0 focus:border-secondary transition-colors text-on-surface appearance-none">
+                <option class="bg-[#111415]">Prodej (Divestice)</option>
+                <option class="bg-[#111415]">Nákup (Akvizice)</option>
+                <option class="bg-[#111415]">Audit portfolia</option>
+              </select>
+            </div>
+          </div>
+          <div class="relative">
+            <label
+              class="font-label-sm text-label-sm uppercase text-secondary mb-2 block"
+              >Zpráva / Specifické požadavky</label
+            >
+            <textarea
+              class="w-full bg-transparent border-0 border-b border-secondary/30 py-3 focus:ring-0 focus:border-secondary transition-colors text-on-surface placeholder:text-outline/30 resize-none"
+              placeholder="Stručně popište svůj investiční horizont nebo detaily aktiva..."
+              rows="4"></textarea>
+          </div>
+          <div class="flex flex-col items-center gap-6">
+            <button
+              class="px-16 py-4 bg-secondary text-on-secondary font-label-sm text-label-sm uppercase tracking-widest hover:brightness-110 transition-all duration-300 w-full md:w-auto"
+              type="submit">
+              Odeslat důvěrnou žádost
+            </button>
+            <p
+              class="text-outline text-xs uppercase tracking-widest text-center">
+              Vaše informace jsou chráněny našimi zásadami mlčenlivosti.
+            </p>
+          </div>
+        </form>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-primary-container w-full py-20 border-t border-secondary/10">
+      <div
+        class="max-w-container-max mx-auto px-8 md:px-16 lg:px-section-padding-lg grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div>
+          <div class="font-display-lg text-headline-sm text-on-surface mb-6">
+            TNREIN
+          </div>
+          <p class="text-on-surface-variant font-body-md max-w-xs">
+            Exkluzivní realitní investice a poradenství se zaměřením na pražskou
+            metropolitní oblast.
+          </p>
+        </div>
+        <div class="flex flex-col gap-4">
+          <span
+            class="font-label-sm text-secondary uppercase tracking-widest mb-2"
+            >Expertíza</span
+          >
+          <a
+            class="text-on-surface-variant hover:text-secondary transition-colors duration-300"
+            href="#"
+            >Činžovní domy</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-secondary transition-colors duration-300"
+            href="#"
+            >Komerční aktiva</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-secondary transition-colors duration-300"
+            href="#"
+            >Pražské portfolio</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-secondary transition-colors duration-300"
+            href="#"
+            >Investiční podmínky</a
+          >
+        </div>
+        <div class="flex flex-col gap-4">
+          <span
+            class="font-label-sm text-secondary uppercase tracking-widest mb-2"
+            >Kontakt</span
+          >
+          <p class="text-on-surface-variant">
+            Exkluzivní realitní investice a poradenství se zaměřením na pražskou
+            metropolitní oblast.
+          </p>
+          <p class="text-on-surface-variant">
+            Exkluzivní realitní investice a poradenství se zaměřením na pražskou
+            metropolitní oblast.
+          </p>
+          <a
+            class="text-on-surface-variant hover:text-secondary transition-colors duration-300"
+            href="#"
+            >Zásady mlčenlivosti</a
+          >
+        </div>
+      </div>
+      <div
+        class="max-w-container-max mx-auto mt-20 pt-8 border-t border-secondary/5 flex flex-col md:flex-row justify-between items-center gap-6 px-8 md:px-16 lg:px-section-padding-lg">
+        <div class="font-body-md text-body-md text-on-surface-variant">
+          © 2024 TNREIN. Všechna práva vyhrazena. Privátní a důvěrné.
+        </div>
+        <div class="flex gap-8">
+          <span
+            class="material-symbols-outlined text-on-surface-variant hover:text-secondary cursor-pointer transition-colors"
+            >Expertíza</span
+          >
+          <span
+            class="material-symbols-outlined text-on-surface-variant hover:text-secondary cursor-pointer transition-colors"
+            >Expertíza</span
+          >
+          <span
+            class="material-symbols-outlined text-on-surface-variant hover:text-secondary cursor-pointer transition-colors"
+            >Expertíza</span
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

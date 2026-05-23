@@ -1,0 +1,7 @@
+Použití:
+
+design-system je skill, ne slash command. Dej prostě UI úkol, nebo napiš použij design-system.
+copywriting stejně.
+seo je slash command přes plugin: /seo audit https://..., /seo schema https://..., /seo technical https://...
+copywritting už ne. Správně copywriting.
+Když chceš stejné UX i pro design a copy, musím z nich udělat /design a /copy commandy.

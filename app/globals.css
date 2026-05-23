@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --color-secondary: 255 183 0;
+  --color-secondary-container: 205 165 35;
+  --color-background: 17 20 21;
+  --color-on-secondary: 17 20 21;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  background: rgb(var(--color-background));
+}
+
+@layer base {
+  ::selection {
+    background: rgb(var(--color-secondary));
+    color: rgb(var(--color-background));
+  }
+
+  a {
+    @apply transition-colors duration-300;
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-container-max px-gutter;
+  }
+
+  .section-band {
+    @apply py-20 md:py-32;
+  }
+  .section-band-top {
+    @apply pt-12 md:pt-20;
+  }
+  .section-band-bottom {
+    @apply pb-12 md:pb-32;
+  }
+
+  .glass-card {
+    @apply rounded-lg border border-white/10 bg-[#111a4a]/45 backdrop-blur-xl;
+  }
+
+  .glass-panel {
+    @apply rounded-lg border border-secondary/10 bg-[#111a4a]/55 backdrop-blur-xl;
+  }
+
+  .section-kicker {
+    @apply mb-4 block text-[12px] font-semibold uppercase tracking-[0.22em] text-secondary;
+  }
+
+  .section-copy {
+    @apply mt-4 max-w-3xl text-body-lg text-on-surface-variant;
+  }
+
+  .button-primary {
+    @apply inline-flex items-center gap-2 rounded-lg bg-secondary px-5 py-3 text-[12px] font-bold uppercase tracking-[0.18em] text-on-secondary transition-all duration-300 hover:brightness-110;
+  }
+
+  .button-secondary {
+    @apply inline-flex items-center gap-2 rounded-lg border border-secondary/40 px-5 py-3 text-[12px] font-bold uppercase tracking-[0.18em] text-secondary transition-all duration-300 hover:bg-secondary/10;
+  }
+
+  .card-link {
+    @apply inline-flex items-center gap-2 text-[12px] font-bold uppercase tracking-[0.18em] text-secondary transition-all duration-300 hover:gap-3 hover:text-secondary-fixed;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  html[data-scroll-fade="ready"] [data-scroll-target="true"] {
+    opacity: var(--scroll-fade-progress, 0);
+    filter: blur(calc((1 - var(--scroll-fade-progress, 0)) * 8px));
+    transition:
+      opacity 320ms linear,
+      filter 320ms linear;
+    will-change: opacity, filter;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html[data-scroll-fade="ready"] [data-scroll-target="true"] {
+      opacity: 1;
+      filter: none;
+      transition: none;
+      will-change: auto;
+    }
+  }
+}

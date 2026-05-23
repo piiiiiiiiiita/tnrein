@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design System"
+  short_description: "Apply TNREIN UI tokens and rules"
+  default_prompt: "Use $design-system to apply the TNREIN design system for finance and commercial real estate UI."

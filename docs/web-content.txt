@@ -1,0 +1,122 @@
+ARCHITEKT REALIT
+Obsahový návrh webu
+Segment: komerční pronájmy a investice do činžovních domů v Praze 1
+Pozice značky: osobní poradenství, architektonický vhled, off-market přístup, důraz na výnos a technický stav
+
+1. STRUKTURA WEBU
+
+1. Homepage
+2. Komerční pronájmy
+3. Činžovní domy
+3.1. 
+3.2. 
+4. Investice
+5. O mně
+6. Kontakt
+
+Logika webu:
+- vstup bez rozptylování
+- dvě jasné cesty podle záměru návštěvníka
+- důkaz zkušenosti a lokální specializace
+- stručný popis služeb
+- přímý kontakt
+
+2. HOMEPAGE
+
+Hero
+Nadpis: Komerční reality a investice v Praze 1. Osobně.
+
+Podnadpis: 15 let zkušeností v centru Prahy, architektonické vzdělání a přístup k off-market nabídkám. Pomáhám s pronájmy, akvizicemi i prodejem činžovních domů.
+
+CTA: Zavolat | Napsat
+
+Rozcestník
+Box 1
+Název: Hledám komerční prostor
+Text: Retail, gastro a služby v centru Prahy. Výběr lokality, technické posouzení a vyjednání podmínek.
+CTA: Více o pronájmech
+
+Box 2
+Název: Investuji do činžovních domů
+Text: Akvizice a prodej domů s důrazem na výnos, stav objektu a dlouhodobý potenciál.
+CTA: Více o investicích
+
+Krátký blok hodnoty
+Nadpis: Architektonický pohled. Obchodní výsledek.
+Text: Díky praxi v Praze 1 posuzuji nejen adresu, ale i technická rizika, dispozice, památková omezení a budoucí využití. Když obchod nedává smysl, řeknu to napřímo.
+
+Hlavní služby
+- Analýza výnosového potenciálu
+- Odhad budoucí hodnoty
+- Audit vhodnosti pro hotel nebo ubytovací koncept
+- Řešení technických a provozních limitů
+
+3. KOMERČNÍ PRONÁJMY
+
+Nadpis: Komerční prostory v lokalitách, které dávají smysl.
+
+Text: Zaměřuji se na retail, gastro a služby v Praze 1. Pomohu vám vybrat adresu, která sedí konceptu, provozu i rozpočtu.
+
+Body:
+- výběr lokality podle typu provozu
+- posouzení technických limitů
+- práce s odstupným a podmínkami nájmu
+- přístup k nabídkám ještě před veřejnou inzercí
+
+4. ČINŽOVNÍ DOMY
+
+Nadpis: Akvizice i prodej domů s důrazem na čísla.
+
+Text: U činžovních domů řeším tržní cenu, výnos, technický stav i potenciál dalšího rozvoje. Pro majitele i investory nabízím diskrétní a přímý postup.
+
+Pro majitele:
+- reálný odhad tržní ceny
+- analýza nájemního výnosu
+- návrh zvýšení hodnoty
+- diskrétní prodej bez veřejné inzerce
+
+Pro investory:
+- off-market nabídky
+- prověření záměru před sdílením detailů
+- možnost spoluinvestice u vybraných projektů
+- mlčenlivost u strategických transakcí
+
+5. INVESTICE
+
+Nadpis: Investice v Praze 1 mají dlouhodobou logiku.
+
+Text: Historické centrum má omezenou nabídku, stabilní poptávku a silný vliv lokality na hodnotu. U každé příležitosti sleduji výnos, rizika i další využití objektu.
+
+Body:
+- omezená nabídka v historickém jádru
+- kombinace nájemního výnosu a růstu hodnoty
+- odolnost lokality v čase
+- posouzení budoucího využití objektu
+
+6. O MNĚ
+
+Nadpis: 15 let v Praze 1. S pohledem architekta.
+
+Text: V nemovitostech neřeším jen prezentaci, ale i technický stav, omezení a reálný potenciál objektu. Od prvního kontaktu po podpis jednáte přímo se mnou.
+
+Body:
+- vzdělání v architektuře
+- lokální znalost Prahy 1
+- přímá osobní zodpovědnost
+- důraz na dlouhodobý vztah, ne rychlou provizi
+
+7. KONTAKT
+
+Nadpis: Pojďme probrat konkrétní nemovitost.
+
+Text: Napište mi nebo zavolejte. Pokud nebude příležitost dávat smysl, řeknu to rovnou.
+
+CTA: Zavolat | Napsat
+
+8. POZNÁMKY PRO DALŠÍ STAVBU WEBU
+
+- Fotografie: reálné prostředí Prahy 1, profesionální portréty, žádný stock styl
+- Tón: věcný, sebevědomý, bez hype
+- Důkaz: čísla, konkrétní zkušenosti, typy realizací
+- Jazyk: krátké věty, minimum marketingových klišé
+- Priorita: důvěra, diskrétnost, odbornost, přímý kontakt

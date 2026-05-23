@@ -1,0 +1,481 @@
+<!doctype html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet" />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              outline: "#90909a",
+              "tertiary-fixed-dim": "#bac3ff",
+              "on-secondary-fixed-variant": "#574500",
+              "on-secondary-container": "#342800",
+              "on-tertiary": "#212b64",
+              "primary-container": "#111a4a",
+              "on-tertiary-container": "#7882c1",
+              "tertiary-fixed": "#dee0ff",
+              "surface-container": "#191e38",
+              "on-primary-fixed": "#0d1647",
+              "inverse-primary": "#535b8e",
+              "surface-container-lowest": "#070c26",
+              "surface-dim": "#0c112b",
+              "surface-tint": "#bbc3fd",
+              primary: "#bbc3fd",
+              "on-tertiary-fixed": "#08144f",
+              "tertiary-container": "#0c1852",
+              "outline-variant": "#46464f",
+              "on-background": "#dee0ff",
+              "on-primary": "#242c5d",
+              tertiary: "#bac3ff",
+              "on-primary-fixed-variant": "#3b4375",
+              "on-secondary-fixed": "#241a00",
+              "inverse-on-surface": "#2a2f4a",
+              "surface-bright": "#333753",
+              background: "#0c112b",
+              "secondary-fixed": "#ffe088",
+              "on-error": "#690005",
+              "secondary-fixed-dim": "#e9c349",
+              "primary-fixed": "#dee0ff",
+              "on-surface-variant": "#c6c5d0",
+              secondary: "#e9c349",
+              "surface-variant": "#2e334f",
+              "on-surface": "#dee0ff",
+              "on-error-container": "#ffdad6",
+              "error-container": "#93000a",
+              "surface-container-highest": "#2e334f",
+              "on-primary-container": "#7b83b9",
+              "on-secondary": "#3c2f00",
+              "inverse-surface": "#dee0ff",
+              "surface-container-high": "#232843",
+              error: "#ffb4ab",
+              "secondary-container": "#af8d11",
+              surface: "#0c112b",
+              "primary-fixed-dim": "#bbc3fd",
+              "surface-container-low": "#151a34",
+              "on-tertiary-fixed-variant": "#38427c",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              unit: "8px",
+              "section-padding-lg": "120px",
+              "margin-mobile": "16px",
+              gutter: "64px",
+              "container-max": "1280px",
+            },
+            fontFamily: {
+              headline: ["Playfair Display"],
+              display: ["Playfair Display"],
+              body: ["Manrope"],
+              label: ["Manrope"],
+            },
+            fontSize: {
+              "label-sm": [
+                "12px",
+                { lineHeight: "1", letterSpacing: "0.1em", fontWeight: "600" },
+              ],
+              "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+              "display-lg": [
+                "64px",
+                {
+                  lineHeight: "1.1",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-md": ["32px", { lineHeight: "1.3", fontWeight: "500" }],
+              "headline-lg-mobile": [
+                "32px",
+                { lineHeight: "1.2", fontWeight: "600" },
+              ],
+              "headline-lg": ["48px", { lineHeight: "1.2", fontWeight: "600" }],
+              "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 300,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      body {
+        background-color: #111415;
+        color: #dee0ff;
+        overflow-x: hidden;
+      }
+    </style>
+  </head>
+  <body class="bg-[#111415] text-on-surface font-body">
+    <!-- TopNavBar -->
+    <nav
+      class="fixed top-0 w-full z-50 bg-[#111415]/80 backdrop-blur-xl border-b border-white/5">
+      <div
+        class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+        <span
+          class="font-display text-headline-md tracking-tighter text-on-surface"
+          >TNREIN</span
+        >
+        <div class="hidden md:flex items-center gap-8">
+          <a
+            class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-500"
+            href="#"
+            >Úvod</a
+          >
+          <a
+            class="font-label text-label-sm uppercase tracking-widest text-secondary border-b border-secondary pb-1"
+            href="#"
+            >Komerční pronájmy</a
+          >
+          <a
+            class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-500"
+            href="#"
+            >Činžovní domy</a
+          >
+          <a
+            class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-500"
+            href="#"
+            >Investice</a
+          >
+          <a
+            class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-500"
+            href="#"
+            >O mně</a
+          >
+          <a
+            class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-500"
+            href="#"
+            >Reference</a
+          >
+          <a
+            class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-500"
+            href="#"
+            >Kontakt</a
+          >
+        </div>
+        <button
+          class="bg-secondary text-on-secondary px-6 py-2 font-label text-label-sm uppercase tracking-widest hover:bg-white hover:text-primary-container transition-all duration-300">
+          Soukromý přístup
+        </button>
+      </div>
+    </nav>
+    <main>
+      <!-- Hero Section -->
+      <section
+        class="relative min-h-screen flex items-center pt-20 bg-[#111415]">
+        <div class="absolute inset-0 z-0 overflow-hidden">
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-[#111415] via-primary-container/80 to-transparent z-10"></div>
+          <img
+            alt="Commercial Real Estate"
+            class="w-full h-full object-cover grayscale opacity-30 scale-105"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNK5Z_eiwlDSy4_jh0l4DDuQuQkbedROU_uDHDneugXCM8V-x9MbP3CyVDGdaUwLtTeO-PsK07vHzg_4GlISg987W9aE825RxLFIPf69V_Bc3LKdtlT7Ajahg1Xbj5UMcw7J7rD7IGDDVH7iw3PUos-Xg7eg8K0R9U8GPFC330os18v1qXdO8Em6q5irigcUJWH1a7tD50jz5tKNg3k84LBKddzTfdMF2SV5Hy8SnhvVe-p2GFdz0j3S4Uh6k-FaMfJMXU94iUCyQ" />
+        </div>
+        <div
+          class="relative z-20 px-gutter max-w-container-max mx-auto w-full grid grid-cols-1 md:grid-cols-12">
+          <div class="md:col-span-8 lg:col-span-6">
+            <span
+              class="font-label text-label-sm text-secondary uppercase mb-6 block tracking-[0.2em]"
+              >Kurátorská prostředí</span
+            >
+            <h1
+              class="font-display text-display-lg-mobile md:text-display-lg mb-8 leading-tight">
+              Prémiová řešení pro komerční nemovitosti.
+            </h1>
+            <p
+              class="font-body text-body-lg text-on-surface-variant mb-12 max-w-xl">
+              Překonáváme mezeru mezi architektonickou vizí a komerční
+              životaschopností. Zastupujeme portfolio nejvyhledávanějších
+              maloobchodních a gastronomických prostor v metropolitním jádru.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6">
+              <button
+                class="bg-secondary text-on-secondary px-10 py-4 font-label text-label-sm uppercase tracking-widest hover:bg-white transition-all">
+                Diskrétní konzultace
+              </button>
+              <button
+                class="border border-secondary/50 text-secondary px-10 py-4 font-label text-label-sm uppercase tracking-widest hover:bg-secondary/10 transition-all">
+                Naše portfolio
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Value Proposition Bento -->
+      <section class="py-32 px-gutter bg-primary-container">
+        <div class="max-w-container-max mx-auto">
+          <div class="text-center mb-24">
+            <h2 class="font-headline text-headline-lg mb-4 text-primary">
+              Strategické komerční umístění
+            </h2>
+            <div class="h-px w-24 bg-secondary mx-auto"></div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Bento Item 1 -->
+            <div
+              class="md:col-span-2 bg-surface-container/50 p-12 border border-white/5 flex flex-col justify-between group overflow-hidden relative">
+              <div class="relative z-10">
+                <span
+                  class="material-symbols-outlined text-secondary text-4xl mb-8"
+                  >account_balance</span
+                >
+                <h3 class="font-headline text-headline-md mb-4 text-primary">
+                  Institucionální expertíza
+                </h3>
+                <p
+                  class="font-body text-body-md text-on-surface-variant max-w-md">
+                  Náš tým poskytuje hloubkovou analýzu trhu a oceňovací služby,
+                  které jdou nad rámec povrchních trendů. Rozumíme vnitřní
+                  hodnotě prvotřídních městských lokalit.
+                </p>
+              </div>
+              <div
+                class="absolute -right-20 -bottom-20 opacity-[0.03] group-hover:opacity-[0.08] transition-opacity duration-700">
+                <span class="material-symbols-outlined text-[300px]"
+                  >architecture</span
+                >
+              </div>
+            </div>
+            <!-- Bento Item 2 -->
+            <div
+              class="bg-tertiary-container p-12 border border-tertiary-container flex flex-col justify-between">
+              <div>
+                <span
+                  class="material-symbols-outlined text-on-tertiary-container text-4xl mb-8"
+                  >verified_user</span
+                >
+                <h3 class="font-headline text-headline-md text-tertiary mb-4">
+                  Off-Market přístup
+                </h3>
+                <p class="font-body text-body-md text-on-tertiary-container">
+                  Nejlepší komerční aktiva se na veřejný trh dostávají jen
+                  zřídka. Poskytujeme exkluzivní přístup k off-market
+                  příležitostem v oblasti maloobchodu a gastro provozů.
+                </p>
+              </div>
+              <a
+                class="mt-8 font-label text-label-sm uppercase tracking-widest text-tertiary flex items-center gap-2 group"
+                href="#"
+                >Poptat nyní
+                <span
+                  class="material-symbols-outlined group-hover:translate-x-2 transition-transform"
+                  >arrow_right_alt</span
+                ></a
+              >
+            </div>
+            <!-- Bento Item 3 -->
+            <div
+              class="bg-surface-container p-12 border border-white/5 flex flex-col items-start">
+              <span
+                class="material-symbols-outlined text-secondary text-4xl mb-8"
+                >restaurant</span
+              >
+              <h3 class="font-headline text-headline-md mb-4 text-primary">
+                Gastro &amp; Maloobchod
+              </h3>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Specializovaná podpora pro špičkové pohostinství a luxusní
+                butikové značky hledající prestižní vlajkové lokality.
+              </p>
+            </div>
+            <!-- Bento Item 4 -->
+            <div
+              class="md:col-span-2 relative min-h-[300px] overflow-hidden border border-white/5">
+              <img
+                alt="High-end Interior"
+                class="absolute inset-0 w-full h-full object-cover grayscale opacity-60 hover:scale-110 transition-transform duration-1000"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXDq5zo8z9hOlAZiUJ8LnN_MX0zCaWMgIE4HDrWkIDVWXXAOpZIMsA4fKEK1K71AzoV2zVubHaflCi9jtTNoFw5S9tadEFA6tpRgaYFJAvdKq0DKOspXrpGQwOgywgQHirnpmaNVZ4Oplee8Nu8CGU3f8piZP9W9IKg2dk0E-DVLyzY7qdlZJ20nKHRW1zja6OPZwnmchnF1VEJU3FFqLYw8gn8fek2CLK35BbEPPFscrtT-nXAo5hwm6CcRUXqmZdhDRtUTsqbv_Rw" />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-[#111415]/90 to-transparent p-12 flex flex-col justify-end">
+                <h3 class="font-headline text-headline-md mb-2 text-primary">
+                  Vizionářské prostory
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant">
+                  Propojujeme transformativní značky s prostory, které odrážejí
+                  jejich identitu.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Process Section -->
+      <section class="bg-[#111415] py-32 border-y border-white/5">
+        <div class="px-gutter max-w-container-max mx-auto">
+          <div
+            class="flex flex-col md:flex-row justify-between items-end mb-20">
+            <div class="max-w-2xl">
+              <span
+                class="font-label text-label-sm text-secondary uppercase mb-4 block"
+                >Metodologie</span
+              >
+              <h2 class="font-headline text-headline-lg text-primary">
+                Promyšlený přístup k prémiovému umístění.
+              </h2>
+            </div>
+            <p
+              class="font-body text-body-md text-on-surface-variant max-w-xs hidden md:block">
+              Preciznost v každé fázi, od počáteční akvizice až po finální
+              podpis nájemní smlouvy.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="space-y-6">
+              <span class="font-display text-display-lg text-secondary/10"
+                >01</span
+              >
+              <h4 class="font-headline text-[24px] text-primary">Analýza</h4>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Začínáme důsledným posouzením dynamiky lokality, pěší dopravy a
+                demografického souladu.
+              </p>
+            </div>
+            <div class="space-y-6">
+              <span class="font-display text-display-lg text-secondary/10"
+                >02</span
+              >
+              <h4 class="font-headline text-[24px] text-primary">Výběr</h4>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Náš pečlivě vybraný seznam obsahuje pouze prostory, které
+                splňují nejvyšší architektonické a komerční standardy.
+              </p>
+            </div>
+            <div class="space-y-6">
+              <span class="font-display text-display-lg text-secondary/10"
+                >03</span
+              >
+              <h4 class="font-headline text-[24px] text-primary">
+                Vyjednávání
+              </h4>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Vedení náročných jednání s naprostou diskrétností pro zajištění
+                podmínek, které podporují dlouhodobý růst.
+              </p>
+            </div>
+            <div class="space-y-6">
+              <span class="font-display text-display-lg text-secondary/10"
+                >04</span
+              >
+              <h4 class="font-headline text-[24px] text-primary">Nasazení</h4>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Bezproblémové předání a průběžná podpora pro integraci vaší
+                značky do nového prémiového prostředí.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- CTA Section -->
+      <section class="py-40 px-gutter bg-primary-container">
+        <div class="text-center max-w-4xl mx-auto">
+          <h2 class="font-display text-headline-lg mb-8 text-primary">
+            Zajistěte si svou komerční stopu v nejexkluzivnějších čtvrtích
+            města.
+          </h2>
+          <p class="font-body text-body-lg text-on-surface-variant mb-12">
+            Ať už jste majitel hledající prémiového nájemce, nebo společnost
+            hledající svou příští vlajkovou loď, poskytujeme odborné znalosti
+            pro precizní orientaci na trhu s luxusem.
+          </p>
+          <div class="inline-flex flex-col items-center gap-4">
+            <button
+              class="bg-secondary text-on-secondary px-16 py-5 font-label text-label-sm uppercase tracking-[0.2em] hover:bg-white hover:text-primary-container transition-all duration-500">
+              Vyžádat diskrétní portfolio
+            </button>
+            <span
+              class="font-label text-[10px] text-on-surface-variant uppercase tracking-widest mt-4"
+              >Důvěrnost zaručena</span
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="w-full py-20 px-gutter border-t border-white/10 bg-[#111415]">
+      <div
+        class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-container-max mx-auto">
+        <div class="space-y-8">
+          <span class="font-display text-headline-sm text-on-surface"
+            >TNREIN</span
+          >
+          <p class="font-body text-body-md text-on-surface-variant max-w-xs">
+            Síť pro prémiové investice do nemovitostí a komerční umístění.
+            Založeno v Praze, sloužící globálním zájmům.
+          </p>
+        </div>
+        <div class="flex flex-col gap-4">
+          <h4
+            class="font-label text-label-sm uppercase tracking-widest text-secondary mb-4">
+            Informace
+          </h4>
+          <a
+            class="font-body text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300"
+            href="#"
+            >Zásady diskrétnosti</a
+          >
+          <a
+            class="font-body text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300"
+            href="#"
+            >Investiční podmínky</a
+          >
+          <a
+            class="font-body text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300"
+            href="#"
+            >Pražské portfolio</a
+          >
+          <a
+            class="font-body text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300"
+            href="#"
+            >Kontakt</a
+          >
+        </div>
+        <div class="flex flex-col gap-4">
+          <h4
+            class="font-label text-label-sm uppercase tracking-widest text-secondary mb-4">
+            Spojení
+          </h4>
+          <div class="flex gap-6">
+            <a
+              class="text-on-surface-variant hover:text-secondary transition-colors"
+              href="#"
+              ><span class="material-symbols-outlined">alternate_email</span></a
+            >
+            <a
+              class="text-on-surface-variant hover:text-secondary transition-colors"
+              href="#"
+              ><span class="material-symbols-outlined">call</span></a
+            >
+            <a
+              class="text-on-surface-variant hover:text-secondary transition-colors"
+              href="#"
+              ><span class="material-symbols-outlined">location_on</span></a
+            >
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant mt-8">
+            © 2024 TNREIN. Všechna práva vyhrazena. Soukromé a důvěrné.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
